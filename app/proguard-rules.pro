@@ -1,0 +1,9 @@
+-keepattributes SourceFile,LineNumberTable
+-keep class com.nh.offlinestudio.** { *; }
+-keep class com.nh.offlinestudio.core.** { *; }
+-keep class androidx.lifecycle.compose.** { *; }
+-keep class androidx.lifecycle.LifecycleOwner { *; }
+-keep class androidx.compose.ui.platform.AndroidCompositionLocals_androidKt { *; }
+-dontwarn java.lang.invoke.StringConcatFactory
+-dontwarn java.lang.invoke.**
+-dontwarn kotlin.**
